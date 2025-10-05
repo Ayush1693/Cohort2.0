@@ -1,0 +1,36 @@
+/* font face we use when we download fonts from outside */
+@font-face  {
+    /* font-family: horror; is used as id */
+    font-family: horror;
+    src: url(../fonts/melted_monster/Melted\ Monster.ttf);
+}
+@font-face  {
+    font-family: horror1;
+    src: url(../fonts/swinging_wake/SwingingWake-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#idh1{
+    color: red;
+    background-color: royalblue;
+    font-size: 100px;
+    font-family: horror1;
+    font-weight: 900;
+    text-align: right;
+    text-transform: lowercase;
+    
+}
+.cl1{
+    color: blueviolet;
+    font-weight: 900;
+    text-align: center;
+    font-family: horror;
+}
