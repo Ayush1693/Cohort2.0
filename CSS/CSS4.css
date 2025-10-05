@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body,head{
+    height: 100%;
+    width: 100%;
+}
+#parent1{
+    width: 20;
+    height: 20vh;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+#box1{
+    width: 10vh;
+    height: 10vh;
+    background-color: red;
+    
+}
+#box2{
+    width: 10vh;
+    height: 10vh;
+    background-color: rgb(174, 34, 196);
+}
+#box3{
+    width: 10vh;
+    height: 10vh;
+    background-color: rgb(204, 230, 40);
+}
